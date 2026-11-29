@@ -1,0 +1,37 @@
+# Fragrance Addict — inspired-by perfume rankings
+
+> Free rankings of 761 affordable perfumes inspired by 382 designer and niche fragrances, built only from Fragrantica community data (ratings, votes, «This perfume reminds me of» yes/no votes, longevity, sillage, accords and season votes) plus typical US prices per 100 ml. English, with a Spanish version under /es/. Updated 2026-11-29.
+
+## How the score works
+- Score = (votes × rating + 1000 × 4.23) / (votes + 1000): a Bayesian average, so a 4.6 with 80 votes does not beat a 4.4 with 5,000.
+- Similarity = % of Fragrantica voters who answered «yes» to «This perfume reminds me of <original>». Pages show the vote count next to it.
+- Typical price = lowest in-stock price in named US online shops per 100 ml, a rough guide dated 29/11/2026. Amazon links are affiliate links (Amazon Associates).
+- No figure on the site is invented or estimated by hand; perfumes with doubtful matches are excluded from the per-original pages.
+
+## Main pages
+- [Full ranking](https://eloyguisande.github.io/fragrance-addict/): all 761 perfumes, filterable.
+- [Inspired-by perfumes by original, A–Z](https://eloyguisande.github.io/fragrance-addict/inspired-by/): one page per designer or niche fragrance with its ranked alternatives.
+- [All brands A–Z](https://eloyguisande.github.io/fragrance-addict/brands/): best-rated perfumes per house (Lattafa, Armaf, Zara…).
+- [Head-to-head comparisons](https://eloyguisande.github.io/fragrance-addict/compare/): 40 alternative-vs-original pages with similarity, longevity, sillage, accords and price.
+- [Biggest savings vs the original](https://eloyguisande.github.io/fragrance-addict/best-value/)
+- [Rated higher than the original](https://eloyguisande.github.io/fragrance-addict/better-than-original/)
+- [Last longer than the original](https://eloyguisande.github.io/fragrance-addict/last-longer/)
+- [Most popular vs most similar](https://eloyguisande.github.io/fragrance-addict/famous-vs-closest/)
+- [Best for winter](https://eloyguisande.github.io/fragrance-addict/winter/)
+- [Fragrantica Awards 2025](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/)
+
+## By scent, season and price
+- [Best vanilla perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/vanilla-perfumes/): Perfumes from our ranking where vanilla is one of the 3 strongest accords on Fragrantica.
+- [Best oud perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/oud-perfumes/): Perfumes from our ranking with oud among their 4 strongest accords on Fragrantica.
+- [Best amber perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/amber-perfumes/): Perfumes from our ranking where amber is one of the 3 strongest accords on Fragrantica.
+- [Best fresh and citrus perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/fresh-citrus-perfumes/): Perfumes from our ranking whose 2 strongest accords on Fragrantica include citrus, fresh, aquatic, marine or ozonic.
+- [Best leather perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/leather-perfumes/): Perfumes from our ranking with leather among their 4 strongest accords on Fragrantica.
+- [Best floral perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/floral-perfumes/): Perfumes from our ranking with a floral accord (white floral, rose, floral, yellow floral) among their 2 strongest on Fragrantica.
+- [Best summer perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/summer/): Perfumes where at least 35 % of Fragrantica season votes go to summer (50+ season votes).
+- [Longest-lasting affordable perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/long-lasting-perfumes/): Perfumes with a Fragrantica longevity of 4 or more out of 5 (1 = very weak, 5 = eternal), with at least 50 longevity votes.
+- [Best perfumes under $30 inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/perfumes-under-30/): Perfumes whose lowest in-stock price in US online shops is under $30 per 100 ml. Prices are a rough guide, checked {d}.
+- [Best perfumes under $50 inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/perfumes-under-50/): Perfumes whose lowest in-stock price in US online shops is under $50 per 100 ml. Prices are a rough guide, checked {d}.
+
+## Optional
+- [Spanish version](https://eloyguisande.github.io/fragrance-addict/?lang=es)
+- [Sitemap](https://eloyguisande.github.io/fragrance-addict/sitemap.xml)
