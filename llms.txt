@@ -1,6 +1,6 @@
 # Fragrance Addict — inspired-by perfume rankings
 
-> Free rankings of 761 affordable perfumes inspired by 382 designer and niche fragrances, built only from Fragrantica community data (ratings, votes, «This perfume reminds me of» yes/no votes, longevity, sillage, accords and season votes) plus typical US prices per 100 ml. English, with a Spanish version under /es/. Updated 2026-11-29.
+> Free rankings of 761 affordable perfumes inspired by 382 designer and niche fragrances, built only from Fragrantica community data (ratings, votes, «This perfume reminds me of» yes/no votes, longevity, sillage, accords, season and day/night votes, Fragrantica Awards) plus typical US prices per 100 ml. English, with a Spanish version of the main pages under /es/. Updated 2026-11-30.
 
 ## How the score works
 - Score = (votes × rating + 1000 × 4.23) / (votes + 1000): a Bayesian average, so a 4.6 with 80 votes does not beat a 4.4 with 5,000.
@@ -10,27 +10,102 @@
 
 ## Main pages
 - [Full ranking](https://eloyguisande.github.io/fragrance-addict/): all 761 perfumes, filterable.
-- [Inspired-by perfumes by original, A–Z](https://eloyguisande.github.io/fragrance-addict/inspired-by/): one page per designer or niche fragrance with its ranked alternatives.
+- [Inspired-by perfumes by original, A–Z](https://eloyguisande.github.io/fragrance-addict/inspired-by/): one page per designer or niche fragrance (382) with its ranked alternatives.
+- [Alternatives by original house](https://eloyguisande.github.io/fragrance-addict/alternatives-to/): 36 designer and niche houses, each original with its best alternatives.
+- [Fragrantica Awards by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/): 94 category pages across 9 years, each nominee with its closest affordable alternative.
+- [Head-to-head comparisons](https://eloyguisande.github.io/fragrance-addict/compare/): 108 alternative-vs-original pages with similarity, longevity, sillage, accords and price.
 - [All brands A–Z](https://eloyguisande.github.io/fragrance-addict/brands/): best-rated perfumes per house (Lattafa, Armaf, Zara…).
-- [Head-to-head comparisons](https://eloyguisande.github.io/fragrance-addict/compare/): 40 alternative-vs-original pages with similarity, longevity, sillage, accords and price.
-- [Biggest savings vs the original](https://eloyguisande.github.io/fragrance-addict/best-value/)
-- [Rated higher than the original](https://eloyguisande.github.io/fragrance-addict/better-than-original/)
-- [Last longer than the original](https://eloyguisande.github.io/fragrance-addict/last-longer/)
-- [Most popular vs most similar](https://eloyguisande.github.io/fragrance-addict/famous-vs-closest/)
-- [Best for winter](https://eloyguisande.github.io/fragrance-addict/winter/)
-- [Fragrantica Awards 2025](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/)
 
-## By scent, season and price
-- [Best vanilla perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/vanilla-perfumes/): Perfumes from our ranking where vanilla is one of the 3 strongest accords on Fragrantica.
-- [Best oud perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/oud-perfumes/): Perfumes from our ranking with oud among their 4 strongest accords on Fragrantica.
-- [Best amber perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/amber-perfumes/): Perfumes from our ranking where amber is one of the 3 strongest accords on Fragrantica.
-- [Best fresh and citrus perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/fresh-citrus-perfumes/): Perfumes from our ranking whose 2 strongest accords on Fragrantica include citrus, fresh, aquatic, marine or ozonic.
-- [Best leather perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/leather-perfumes/): Perfumes from our ranking with leather among their 4 strongest accords on Fragrantica.
-- [Best floral perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/floral-perfumes/): Perfumes from our ranking with a floral accord (white floral, rose, floral, yellow floral) among their 2 strongest on Fragrantica.
-- [Best summer perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/summer/): Perfumes where at least 35 % of Fragrantica season votes go to summer (50+ season votes).
-- [Longest-lasting affordable perfumes inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/long-lasting-perfumes/): Perfumes with a Fragrantica longevity of 4 or more out of 5 (1 = very weak, 5 = eternal), with at least 50 longevity votes.
-- [Best perfumes under $30 inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/perfumes-under-30/): Perfumes whose lowest in-stock price in US online shops is under $30 per 100 ml. Prices are a rough guide, checked {d}.
-- [Best perfumes under $50 inspired by designer fragrances](https://eloyguisande.github.io/fragrance-addict/perfumes-under-50/): Perfumes whose lowest in-stock price in US online shops is under $50 per 100 ml. Prices are a rough guide, checked {d}.
+## By scent
+- [Vanilla](https://eloyguisande.github.io/fragrance-addict/vanilla-perfumes/): Perfumes from our ranking where vanilla is one of the 3 strongest accords on Fragrantica.
+- [Oud](https://eloyguisande.github.io/fragrance-addict/oud-perfumes/): Perfumes from our ranking with oud among their 4 strongest accords on Fragrantica.
+- [Amber](https://eloyguisande.github.io/fragrance-addict/amber-perfumes/): Perfumes from our ranking where amber is one of the 3 strongest accords on Fragrantica.
+- [Fresh and citrus](https://eloyguisande.github.io/fragrance-addict/fresh-citrus-perfumes/): Perfumes from our ranking whose 2 strongest accords on Fragrantica include citrus, fresh, aquatic, marine or ozonic.
+- [Leather](https://eloyguisande.github.io/fragrance-addict/leather-perfumes/): Perfumes from our ranking with leather among their 4 strongest accords on Fragrantica.
+- [Floral](https://eloyguisande.github.io/fragrance-addict/floral-perfumes/): Perfumes from our ranking with a floral accord (white floral, rose, floral, yellow floral) among their 2 strongest on Fragrantica.
+- [Sweet](https://eloyguisande.github.io/fragrance-addict/sweet-perfumes/): Perfumes from our ranking where sweet is one of the 3 strongest accords on Fragrantica.
+- [Woody](https://eloyguisande.github.io/fragrance-addict/woody-perfumes/): Perfumes from our ranking where woody is one of the 3 strongest accords on Fragrantica.
+- [Warm spicy](https://eloyguisande.github.io/fragrance-addict/warm-spicy-perfumes/): Perfumes from our ranking where warm spicy is one of the 3 strongest accords on Fragrantica.
+- [Fruity](https://eloyguisande.github.io/fragrance-addict/fruity-perfumes/): Perfumes from our ranking where fruity is one of the 3 strongest accords on Fragrantica.
+- [Fresh spicy](https://eloyguisande.github.io/fragrance-addict/fresh-spicy-perfumes/): Perfumes from our ranking where fresh spicy is one of the 3 strongest accords on Fragrantica.
+- [Aromatic](https://eloyguisande.github.io/fragrance-addict/aromatic-perfumes/): Perfumes from our ranking where aromatic is one of the 3 strongest accords on Fragrantica.
+- [Powdery](https://eloyguisande.github.io/fragrance-addict/powdery-perfumes/): Perfumes from our ranking where powdery is one of the 3 strongest accords on Fragrantica.
+- [Musky](https://eloyguisande.github.io/fragrance-addict/musky-perfumes/): Perfumes from our ranking where musky is one of the 3 strongest accords on Fragrantica.
+- [Green](https://eloyguisande.github.io/fragrance-addict/green-perfumes/): Perfumes from our ranking where green is one of the 3 strongest accords on Fragrantica.
+- [Caramel](https://eloyguisande.github.io/fragrance-addict/caramel-perfumes/): Perfumes from our ranking where caramel is one of the 3 strongest accords on Fragrantica.
+- [Almond](https://eloyguisande.github.io/fragrance-addict/almond-perfumes/): Perfumes from our ranking where almond is one of the 3 strongest accords on Fragrantica.
+- [Coconut](https://eloyguisande.github.io/fragrance-addict/coconut-perfumes/): Perfumes from our ranking where coconut is one of the 3 strongest accords on Fragrantica.
+- [Tobacco](https://eloyguisande.github.io/fragrance-addict/tobacco-perfumes/): Perfumes from our ranking where tobacco is one of the 3 strongest accords on Fragrantica.
+- [Lavender](https://eloyguisande.github.io/fragrance-addict/lavender-perfumes/): Perfumes from our ranking where lavender is one of the 3 strongest accords on Fragrantica.
+- [Honey](https://eloyguisande.github.io/fragrance-addict/honey-perfumes/): Perfumes from our ranking where honey is one of the 3 strongest accords on Fragrantica.
+- [Tropical](https://eloyguisande.github.io/fragrance-addict/tropical-perfumes/): Perfumes from our ranking where tropical is one of the 3 strongest accords on Fragrantica.
+- [Patchouli](https://eloyguisande.github.io/fragrance-addict/patchouli-perfumes/): Perfumes from our ranking where patchouli is one of the 3 strongest accords on Fragrantica.
+- [Cherry](https://eloyguisande.github.io/fragrance-addict/cherry-perfumes/): Perfumes from our ranking where cherry is one of the 3 strongest accords on Fragrantica.
+- [Cinnamon](https://eloyguisande.github.io/fragrance-addict/cinnamon-perfumes/): Perfumes from our ranking where cinnamon is one of the 3 strongest accords on Fragrantica.
+- [Iris](https://eloyguisande.github.io/fragrance-addict/iris-perfumes/): Perfumes from our ranking where iris is one of the 3 strongest accords on Fragrantica.
+- [Coffee](https://eloyguisande.github.io/fragrance-addict/coffee-perfumes/): Perfumes from our ranking where coffee is one of the 3 strongest accords on Fragrantica.
+
+## Season and occasion
+- [Summer](https://eloyguisande.github.io/fragrance-addict/summer/): Perfumes where at least 35 % of Fragrantica season votes go to summer (50+ season votes).
+- [Long-lasting](https://eloyguisande.github.io/fragrance-addict/long-lasting-perfumes/): Perfumes with a Fragrantica longevity of 4 or more out of 5 (1 = very weak, 5 = eternal), with at least 50 longevity votes.
+- [Spring](https://eloyguisande.github.io/fragrance-addict/spring/): Perfumes where at least 33 % of Fragrantica season votes go to spring (50+ season votes; the typical perfume in our ranking gets 27 %).
+- [Fall](https://eloyguisande.github.io/fragrance-addict/fall/): Perfumes where at least 35 % of Fragrantica season votes go to autumn (50+ season votes; the typical perfume in our ranking gets 28 %).
+- [Date night](https://eloyguisande.github.io/fragrance-addict/date-night/): Perfumes where at least 60 % of Fragrantica day/night votes go to night (50+ votes; the typical perfume in our ranking gets 47 %).
+- [Office and daytime](https://eloyguisande.github.io/fragrance-addict/office/): Perfumes where at least 68 % of Fragrantica day/night votes go to day (50+ votes; the typical perfume in our ranking gets 53 %) and the sillage rating is 3 or less out of 4, so they do not fill the room.
+- [Winter](https://eloyguisande.github.io/fragrance-addict/winter/)
+- [Last longer than the original](https://eloyguisande.github.io/fragrance-addict/last-longer/)
+
+## Price and gender
+- [Under $30](https://eloyguisande.github.io/fragrance-addict/perfumes-under-30/): Perfumes whose lowest in-stock price in US online shops is under $30 per 100 ml. Prices are a rough guide, checked 29/11/2026.
+- [Under $50](https://eloyguisande.github.io/fragrance-addict/perfumes-under-50/): Perfumes whose lowest in-stock price in US online shops is under $50 per 100 ml. Prices are a rough guide, checked 29/11/2026.
+- [Men's](https://eloyguisande.github.io/fragrance-addict/mens-perfumes/): Perfumes from our ranking that Fragrantica lists as for men.
+- [Men's under $30](https://eloyguisande.github.io/fragrance-addict/mens-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as for men, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 29/11/2026).
+- [Men's under $50](https://eloyguisande.github.io/fragrance-addict/mens-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as for men, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 29/11/2026).
+- [Women's](https://eloyguisande.github.io/fragrance-addict/womens-perfumes/): Perfumes from our ranking that Fragrantica lists as for women.
+- [Women's under $30](https://eloyguisande.github.io/fragrance-addict/womens-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as for women, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 29/11/2026).
+- [Women's under $50](https://eloyguisande.github.io/fragrance-addict/womens-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as for women, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 29/11/2026).
+- [Unisex](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes/): Perfumes from our ranking that Fragrantica lists as unisex.
+- [Unisex under $30](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as unisex, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 29/11/2026).
+- [Unisex under $50](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as unisex, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 29/11/2026).
+- [Biggest savings](https://eloyguisande.github.io/fragrance-addict/best-value/)
+- [Rated higher than the original](https://eloyguisande.github.io/fragrance-addict/better-than-original/)
+
+## Gift ideas
+- [For him](https://eloyguisande.github.io/fragrance-addict/gifts-for-him/): Men's perfumes from our ranking with a score of at least 4.23 (the average) and an Amazon US listing, sorted by how many Fragrantica users say they own one: a safer bet for a blind gift than a niche favourite.
+- [Gifts under $30](https://eloyguisande.github.io/fragrance-addict/perfume-gifts-under-30/): Perfumes from our ranking with a typical US price under $30 per 100 ml (checked 29/11/2026), a score of at least 4.23 (the average) and an Amazon US listing, sorted by how many Fragrantica users say they own one.
+
+## By original house
+- [All original houses](https://eloyguisande.github.io/fragrance-addict/alternatives-to/)
+- [Parfums de Marly](https://eloyguisande.github.io/fragrance-addict/alternatives-to/parfums-de-marly/)
+- [Yves Saint Laurent](https://eloyguisande.github.io/fragrance-addict/alternatives-to/yves-saint-laurent/)
+- [Dior](https://eloyguisande.github.io/fragrance-addict/alternatives-to/dior/)
+- [Rabanne](https://eloyguisande.github.io/fragrance-addict/alternatives-to/rabanne/)
+- [Giorgio Armani](https://eloyguisande.github.io/fragrance-addict/alternatives-to/giorgio-armani/)
+- [Tom Ford](https://eloyguisande.github.io/fragrance-addict/alternatives-to/tom-ford/)
+- [Montale](https://eloyguisande.github.io/fragrance-addict/alternatives-to/montale/)
+- [By Kilian](https://eloyguisande.github.io/fragrance-addict/alternatives-to/by-kilian/)
+- [Jean Paul Gaultier](https://eloyguisande.github.io/fragrance-addict/alternatives-to/jean-paul-gaultier/)
+- [Creed](https://eloyguisande.github.io/fragrance-addict/alternatives-to/creed/)
+- [Kayali Fragrances](https://eloyguisande.github.io/fragrance-addict/alternatives-to/kayali-fragrances/)
+- [Louis Vuitton](https://eloyguisande.github.io/fragrance-addict/alternatives-to/louis-vuitton/)
+
+## Fragrantica Awards
+- [Top 10 of 2025](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/)
+- [2025 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2025/)
+- [2024 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2024/)
+- [2023 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2023/)
+- [2022 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2022/)
+- [2021 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2021/)
+- [2020 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2020/)
+- [2019 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2019/)
+- [2018 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2018/)
+- [2017 by category](https://eloyguisande.github.io/fragrance-addict/fragrantica-awards/2017/)
+
+## More rankings
+- [Head-to-head comparisons](https://eloyguisande.github.io/fragrance-addict/compare/)
+- [Most popular vs most similar](https://eloyguisande.github.io/fragrance-addict/famous-vs-closest/)
+- [Inspired-by A–Z](https://eloyguisande.github.io/fragrance-addict/inspired-by/)
+- [All brands A–Z](https://eloyguisande.github.io/fragrance-addict/brands/)
 
 ## Optional
 - [Spanish version](https://eloyguisande.github.io/fragrance-addict/?lang=es)
