@@ -1,11 +1,11 @@
 # Fragrance Addict — inspired-by perfume rankings
 
-> Free rankings of 761 affordable perfumes inspired by 382 designer and niche fragrances, built only from Fragrantica community data (ratings, votes, «This perfume reminds me of» yes/no votes, longevity, sillage, accords, season and day/night votes, Fragrantica Awards) plus typical US prices per 100 ml. English, with a Spanish version of the main pages under /es/. Updated 2026-11-30.
+> Free rankings of 761 affordable perfumes inspired by 382 designer and niche fragrances, built only from Fragrantica community data (ratings, votes, «This perfume reminds me of» yes/no votes, longevity, sillage, accords, season and day/night votes, Fragrantica Awards) plus typical US prices per 100 ml. English, with a Spanish version of the main pages under /es/. Updated 2026-12-06.
 
 ## How the score works
 - Score = (votes × rating + 1000 × 4.23) / (votes + 1000): a Bayesian average, so a 4.6 with 80 votes does not beat a 4.4 with 5,000.
 - Similarity = % of Fragrantica voters who answered «yes» to «This perfume reminds me of <original>». Pages show the vote count next to it.
-- Typical price = lowest in-stock price in named US online shops per 100 ml, a rough guide dated 29/11/2026. Amazon links are affiliate links (Amazon Associates).
+- Typical price = lowest in-stock price in named US online shops per 100 ml, a rough guide dated 06/12/2026. Amazon links are affiliate links (Amazon Associates).
 - No figure on the site is invented or estimated by hand; perfumes with doubtful matches are excluded from the per-original pages.
 
 ## Main pages
@@ -56,23 +56,23 @@
 - [Last longer than the original](https://eloyguisande.github.io/fragrance-addict/last-longer/)
 
 ## Price and gender
-- [Under $30](https://eloyguisande.github.io/fragrance-addict/perfumes-under-30/): Perfumes whose lowest in-stock price in US online shops is under $30 per 100 ml. Prices are a rough guide, checked 29/11/2026.
-- [Under $50](https://eloyguisande.github.io/fragrance-addict/perfumes-under-50/): Perfumes whose lowest in-stock price in US online shops is under $50 per 100 ml. Prices are a rough guide, checked 29/11/2026.
+- [Under $30](https://eloyguisande.github.io/fragrance-addict/perfumes-under-30/): Perfumes whose lowest in-stock price in US online shops is under $30 per 100 ml. Prices are a rough guide, checked 06/12/2026.
+- [Under $50](https://eloyguisande.github.io/fragrance-addict/perfumes-under-50/): Perfumes whose lowest in-stock price in US online shops is under $50 per 100 ml. Prices are a rough guide, checked 06/12/2026.
 - [Men's](https://eloyguisande.github.io/fragrance-addict/mens-perfumes/): Perfumes from our ranking that Fragrantica lists as for men.
-- [Men's under $30](https://eloyguisande.github.io/fragrance-addict/mens-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as for men, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 29/11/2026).
-- [Men's under $50](https://eloyguisande.github.io/fragrance-addict/mens-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as for men, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 29/11/2026).
+- [Men's under $30](https://eloyguisande.github.io/fragrance-addict/mens-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as for men, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 06/12/2026).
+- [Men's under $50](https://eloyguisande.github.io/fragrance-addict/mens-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as for men, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 06/12/2026).
 - [Women's](https://eloyguisande.github.io/fragrance-addict/womens-perfumes/): Perfumes from our ranking that Fragrantica lists as for women.
-- [Women's under $30](https://eloyguisande.github.io/fragrance-addict/womens-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as for women, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 29/11/2026).
-- [Women's under $50](https://eloyguisande.github.io/fragrance-addict/womens-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as for women, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 29/11/2026).
+- [Women's under $30](https://eloyguisande.github.io/fragrance-addict/womens-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as for women, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 06/12/2026).
+- [Women's under $50](https://eloyguisande.github.io/fragrance-addict/womens-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as for women, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 06/12/2026).
 - [Unisex](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes/): Perfumes from our ranking that Fragrantica lists as unisex.
-- [Unisex under $30](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as unisex, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 29/11/2026).
-- [Unisex under $50](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as unisex, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 29/11/2026).
+- [Unisex under $30](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes-under-30/): Perfumes from our ranking that Fragrantica lists as unisex, with a lowest in-stock US price under $30 per 100 ml (rough guide, checked 06/12/2026).
+- [Unisex under $50](https://eloyguisande.github.io/fragrance-addict/unisex-perfumes-under-50/): Perfumes from our ranking that Fragrantica lists as unisex, with a lowest in-stock US price under $50 per 100 ml (rough guide, checked 06/12/2026).
 - [Biggest savings](https://eloyguisande.github.io/fragrance-addict/best-value/)
 - [Rated higher than the original](https://eloyguisande.github.io/fragrance-addict/better-than-original/)
 
 ## Gift ideas
 - [For him](https://eloyguisande.github.io/fragrance-addict/gifts-for-him/): Men's perfumes from our ranking with a score of at least 4.23 (the average) and an Amazon US listing, sorted by how many Fragrantica users say they own one: a safer bet for a blind gift than a niche favourite.
-- [Gifts under $30](https://eloyguisande.github.io/fragrance-addict/perfume-gifts-under-30/): Perfumes from our ranking with a typical US price under $30 per 100 ml (checked 29/11/2026), a score of at least 4.23 (the average) and an Amazon US listing, sorted by how many Fragrantica users say they own one.
+- [Gifts under $30](https://eloyguisande.github.io/fragrance-addict/perfume-gifts-under-30/): Perfumes from our ranking with a typical US price under $30 per 100 ml (checked 06/12/2026), a score of at least 4.23 (the average) and an Amazon US listing, sorted by how many Fragrantica users say they own one.
 
 ## By original house
 - [All original houses](https://eloyguisande.github.io/fragrance-addict/alternatives-to/)
